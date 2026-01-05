@@ -1,0 +1,98 @@
+[
+  {
+    "id": 1767188395719,
+    "name": "Augmentin",
+    "company": "GlaxoSmithKline",
+    "type": "Tablet",
+    "price": 55,
+    "qty": 350
+  },
+  {
+    "id": 1767188426000,
+    "name": "Brufen",
+    "company": "Abbott",
+    "type": "Tablet",
+    "price": 40,
+    "qty": 650
+  },
+  {
+    "id": 1767188463498,
+    "name": "ORS Sachet",
+    "company": "Getz Pharma",
+    "type": "Sachet",
+    "price": 70,
+    "qty": 300
+  },
+  {
+    "id": 1767188537059,
+    "name": "Electral Sachet",
+    "company": "Ferozsons",
+    "type": "Sachet",
+    "price": 110,
+    "qty": 450
+  },
+  {
+    "id": 1767188595492,
+    "name": "Enterogermina Sachet",
+    "company": "Sanofi",
+    "type": "Sachet",
+    "price": 180,
+    "qty": 200
+  },
+  {
+    "id": 1767188647803,
+    "name": "Calpol",
+    "company": "GlaxoSmithKline",
+    "type": "Syrup",
+    "price": 50,
+    "qty": 400
+  },
+  {
+    "id": 1767188681746,
+    "name": "Benadryl",
+    "company": "Johnson & Johnson",
+    "type": "Syrup",
+    "price": 80,
+    "qty": 800
+  },
+  {
+    "id": 1767188715724,
+    "name": "Motilium",
+    "company": "Janssen",
+    "type": "Syrup",
+    "price": 320,
+    "qty": 500
+  },
+  {
+    "id": 1767188742247,
+    "name": "Brufen",
+    "company": "Abbott",
+    "type": "Injection",
+    "price": 130,
+    "qty": 250
+  },
+  {
+    "id": 1767188768907,
+    "name": "Avil",
+    "company": "Sanofi",
+    "type": "Injection",
+    "price": 170,
+    "qty": 300
+  },
+  {
+    "id": 1767188806989,
+    "name": "Novidat",
+    "company": "Sami Pharmaceuticals",
+    "type": "Injection",
+    "price": 280,
+    "qty": 450
+  },
+  {
+    "id": 1767514028747,
+    "name": "Panadol",
+    "company": "GlaxoSmith",
+    "type": "Tablet",
+    "price": 20,
+    "qty": 500
+  }
+]

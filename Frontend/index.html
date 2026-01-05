@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ABC Medical Store Nowshera</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/bootstrap.min.css">
+</head>
+<body style="background-color: rgb(230, 230, 230);">
+    <div class="container">
+        <h1 class="text-center mt-5">ABC Medical Store Nowshera</h1>
+        <div class="row justify-content-center align-items-center mt-5">
+            <div class="col-lg-10 col-md-10 col-sm-11 col-12">
+              <div class="d-flex justify-content-end mb-3">
+                <button class="btn btn-success" onclick="openAddModal()">
+                    + Add Medicine
+                </button>
+              </div>
+
+
+
+                <div class="table-responsive">
+                    <table class="table table-striped table-bordered table-hover">
+                        <thead>
+                            <tr>
+                                <th>Sr.No</th>
+                                <th>Name</th>
+                                <th>Company</th>
+                                <th>Price</th>
+                                <th>Quantity</th>
+                                <th>Type</th>
+                                <th>Action</th>
+                            </tr>
+                        </thead>
+                        <tbody id="medicineTable">
+                            
+                        </tbody>
+                    </table>
+                </div>
+                
+            </div>
+        </div>
+
+
+        <!-- This is for to show details of a medicine in popup -->
+<div class="modal fade" id="viewModal" tabindex="-1">
+  <div class="modal-dialog modal-dialog-centered">
+    <div class="modal-content bg-dark text-white">
+
+      <div class="modal-header">
+        <h5 class="modal-title">Medicine Detail</h5>
+        <button class="btn-close btn-close-white" data-bs-dismiss="modal"></button>
+      </div>
+
+      <div class="modal-body">
+        <p><b>Name:</b> <span id="vName"></span></p>
+        <p><b>Company:</b> <span id="vCompany"></span></p>
+        <p><b>Type:</b> <span id="vType"></span></p>
+        <p><b>Price:</b> <span id="vPrice"></span></p>
+        <p><b>Quantity:</b> <span id="vQty"></span></p>
+      </div>
+
+    </div>
+  </div>
+</div>
+
+<!-- This is for to add a new item in the list. -->
+
+<div class="modal fade" id="addModal" tabindex="-1">
+  <div class="modal-dialog modal-dialog-centered">
+    <div class="modal-content bg-dark text-white">
+
+      <div class="modal-header">
+        <h5 class="modal-title">Add Medicine</h5>
+        <button class="btn-close btn-close-white" data-bs-dismiss="modal"></button>
+      </div>
+
+      <div class="modal-body">
+
+        <input class="form-control mb-2" id="addName" placeholder="Medicine Name">
+        <input class="form-control mb-2" id="addCompany" placeholder="Company">
+
+        <select class="form-control mb-2" id="addType">
+          <option value="">Select Type</option>
+          <option>Tablet</option>
+          <option>Syrup</option>
+          <option>Injection</option>
+          <option>Sachet</option>
+        </select>
+
+        <input type="number" class="form-control mb-2" id="addPrice" placeholder="Price">
+        <input type="number" class="form-control mb-2" id="addQty" placeholder="Quantity">
+
+      </div>
+
+      <div class="modal-footer">
+        <button class="btn btn-success" onclick="addMedicine()">Save</button>
+      </div>
+
+    </div>
+  </div>
+</div>
+
+
+<!-- This is for to delete an item from the list. -->
+
+<div class="modal fade" id="deleteModal" tabindex="-1">
+  <div class="modal-dialog modal-dialog-centered">
+    <div class="modal-content bg-dark text-white">
+
+      <div class="modal-header">
+        <h5 class="modal-title text-danger">Confirm Delete</h5>
+        <button class="btn-close btn-close-white" data-bs-dismiss="modal"></button>
+      </div>
+
+      <div class="modal-body">
+        <p>Are you sure you want to delete this medicine?</p>
+      </div>
+
+      <div class="modal-footer">
+        <button class="btn btn-secondary" data-bs-dismiss="modal">No</button>
+        <button class="btn btn-danger" onclick="confirmDelete()">Yes</button>
+      </div>
+
+    </div>
+  </div>
+</div>
+
+
+
+<!-- This is for to edit an item in the list. -->
+<div class="modal fade" id="editModal" tabindex="-1">
+  <div class="modal-dialog modal-dialog-centered">
+    <div class="modal-content bg-dark text-white">
+
+      <div class="modal-header">
+        <h5 class="modal-title">Update Medicine</h5>
+        <button class="btn-close btn-close-white" data-bs-dismiss="modal"></button>
+      </div>
+
+      <div class="modal-body">
+        <input type="hidden" id="editId">
+
+        <div class="mb-2">
+          <input class="form-control" id="editName" placeholder="Medicine Name">
+        </div>
+
+        <div class="mb-2">
+          <input class="form-control" id="editCompany" placeholder="Company">
+        </div>
+
+        <div class="mb-2">
+          <select class="form-control" id="editType">
+            <option>Tablet</option>
+            <option>Syrup</option>
+            <option>Injection</option>
+            <option>Sachet</option>
+          </select>
+        </div>
+
+        <div class="mb-2">
+          <input type="number" class="form-control" id="editPrice" placeholder="Price">
+        </div>
+
+        <div class="mb-2">
+          <input type="number" class="form-control" id="editQty" placeholder="Quantity">
+        </div>
+      </div>
+
+      <div class="modal-footer">
+        <button class="btn btn-success" onclick="updateMedicine()">Update</button>
+      </div>
+
+    </div>
+  </div>
+</div>
+
+
+    </div>
+    <script src="js/app.js"></script>
+    <script src="js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
